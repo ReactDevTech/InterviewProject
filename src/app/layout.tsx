@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Special Opportunity | Redome Mohali",
-  description: "Join Redome Mohali and explore a special future.",
+  title: "Special Opportunity | Redomey Mohali",
+  description: "Join Redomey Mohali and explore a special future.",
 };
 
 export default function RootLayout({

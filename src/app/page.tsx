@@ -84,7 +84,7 @@ export default function Home() {
         }}>
           <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", fontWeight: "bold", fontSize: "1.2rem", color: isLoading ? "transparent" : "inherit" }}>
             <Building2 size={24} color={isLoading ? "transparent" : "var(--primary)"} />
-            <span>Redome</span>
+            <span>Redomey</span>
           </div>
           <div style={{ display: "flex", gap: "2rem", fontSize: "0.9rem", color: isLoading ? "transparent" : "var(--secondary)" }}>
             <span>Careers</span>
@@ -151,7 +151,7 @@ export default function Home() {
               <div style={{ display: "flex", justifyContent: "center", marginBottom: "1rem" }}>
                 <Building2 size={64} color="var(--primary)" />
               </div>
-              <h1 style={{ fontSize: "2rem", color: "var(--foreground)", fontWeight: "800", marginBottom: "0.5rem" }}>Redome</h1>
+              <h1 style={{ fontSize: "2rem", color: "var(--foreground)", fontWeight: "800", marginBottom: "0.5rem" }}>Redomey</h1>
               <p style={{ color: "var(--secondary)", fontWeight: "500" }}>Career Portal • Mohali Hub</p>
               <div style={{ height: "4px", width: "40px", background: "var(--primary)", margin: "1.5rem auto", borderRadius: "2px" }}></div>
               <p style={{ fontSize: "1rem", color: "var(--secondary)" }}>Interview Registration Form</p>
@@ -263,7 +263,7 @@ export default function Home() {
             
             <h1 className="valentine-title">Will you be my Valentine?</h1>
             <p style={{ marginBottom: "2rem", fontSize: "1.1rem", color: "#000000", fontWeight: "600" }}>
-              Hey {formData.name}, Redome brought us together, but I want us to be forever.
+              Hey {formData.name}, Redomey brought us together, but I want us to be forever.
             </p>
 
             <div style={{ display: "flex", flexDirection: "column", gap: "1rem", alignItems: "center" }}>
